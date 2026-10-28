@@ -1,0 +1,36 @@
+{
+  "name": "art-bar",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "seed:prod": "tsx scripts/seed-production-data.mjs"
+  },
+  "dependencies": {
+    "@react-three/fiber": "8.15.14",
+    "@supabase/ssr": "^0.5.2",
+    "@supabase/supabase-js": "^2.45.4",
+    "bufferutil": "^4.1.0",
+    "framer-motion": "10.18.0",
+    "next": "13.5.11",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "three": "0.158.0",
+    "utf-8-validate": "^6.0.6"
+  },
+  "devDependencies": {
+    "@types/node": "20.8.10",
+    "@types/react": "18.2.33",
+    "@types/react-dom": "18.2.14",
+    "@types/three": "0.158.0",
+    "eslint": "8.51.0",
+    "eslint-config-next": "13.5.11",
+    "language-subtag-registry": "0.3.20",
+    "tsconfig-paths": "4.2.0",
+    "tsx": "^4.19.2",
+    "typescript": "5.2.2"
+  }
+}
